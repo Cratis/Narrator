@@ -1,3 +1,5 @@
+First, read the shared rules at `.cratis/ai/rules/general.md` from the repository root.
+
 # Narrator — project context
 
 Reads your Cratis Chronicle event stores back to you — browse the streams,
